@@ -1,0 +1,6 @@
+#higher value functions
+def music_taste(song):
+  return song + "#1"
+def order_it(song, func):
+  return func(song)
+print(order_it("The one", music_taste))
